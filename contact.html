@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Contact Us | Fatima Zahid</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+<style>
+:root{
+  --bg:#fff8f0;
+  --card:#fff6f0;
+  --page-text:#3e2723;
+  --accent:#ff6f3c;
+  --accent-2:#ffb74d;
+  --muted:#6d4c41;
+  --shadow: rgba(255,140,60,0.15);
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:"Poppins",sans-serif;
+  background: var(--bg);
+  color:var(--page-text);
+  -webkit-font-smoothing:antialiased;
+}
+
+.container{
+  max-width:820px;
+  margin:60px auto;
+  padding:20px;
+  text-align:center;
+}
+
+nav{
+  display:flex;
+  justify-content:center;
+  gap:12px;
+  margin-bottom:28px;
+}
+nav a{
+  text-decoration:none;
+  padding:10px 18px;
+  background: linear-gradient(180deg, var(--accent), var(--accent-2));
+  color:#fff;
+  font-weight:600;
+  border-radius:8px;
+}
+nav a:hover{
+  transform:translateY(-4px);
+  box-shadow:0 18px 40px rgba(255,111,60,0.3);
+}
+
+.contact-card{
+  background:var(--card);
+  color:var(--page-text);
+  padding:28px;
+  border-radius:16px;
+  max-width:640px;
+  margin:0 auto;
+  box-shadow:0 10px 30px var(--shadow);
+  border:1px solid rgba(255,111,60,0.1);
+  transition: transform .35s ease, box-shadow .35s ease;
+}
+.contact-card:hover{
+  transform: translateY(-12px);
+  box-shadow: 0 40px 120px rgba(255,111,60,0.25);
+}
+
+.contact-card p{
+  font-size:18px;
+  margin:14px 0;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:12px;
+}
+
+.contact-card i{
+  font-size:20px;
+  width:34px;
+  height:34px;
+  display:inline-grid;
+  place-items:center;
+  border-radius:8px;
+  background:linear-gradient(180deg, rgba(255,255,255,0.03), rgba(0,0,0,0.06));
+  color:var(--accent);
+}
+.contact-card p:hover i{
+  transform: translateY(-4px) scale(1.06);
+}
+
+.caption{
+  margin-top:12px;
+  color:var(--muted);
+  font-size:13px;
+}
+</style>
+</head>
+<body>
+<div class="container">
+  <nav>
+    <a href="index.html">About Us</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <div class="contact-card">
+    <p><i class="fas fa-envelope"></i> fatimahiqra00@gmail.com</p>
+    <p><i class="fas fa-phone"></i> 0317-4205117</p>
+    <div class="caption">Feel free to reach out — I usually respond within a day.</div>
+  </div>
+</div>
+</body>
+</html>
